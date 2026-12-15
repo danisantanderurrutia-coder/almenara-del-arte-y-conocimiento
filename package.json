@@ -1,0 +1,9 @@
+{
+  "name": "comic-y-escritos-studio",
+  "version": "1.0.0",
+  "description": "Centro de Mando para Gestión de Universos, Guiones, Prompts de IA y Maquetación de Cómics, Webtoons y Novelas Ilustradas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

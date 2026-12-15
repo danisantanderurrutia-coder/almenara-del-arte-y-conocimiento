@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Almenara de los Sueños</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Cinzel:wght@500;600;800&family=Comic+Neue:ital,wght@0,700;1,700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./shell.css" />
+</head>
+<body>
+  <!-- CAPA DE GRANO CINEMATOGRÁFICO SUTIL -->
+  <div class="almenara-film-grain" aria-hidden="true"></div>
+  <div class="app-shell">
+    <!-- BARRA SUPERIOR: marca + un único botón desplegable -->
+    <header class="topbar">
+      <button id="brandHome" class="brand" title="Inicio">
+        <span id="brandMark" class="brand-mark"></span>
+        <span id="brandName" class="brand-name">Almenara de los Sueños</span>
+      </button>
+
+      <div class="menu-wrap">
+        <button id="btnProjectMenu" class="menu-btn" aria-haspopup="true">
+          <span id="projectMenuLabel">Proyectos</span><span class="caret">▾</span>
+        </button>
+        <div id="projectMenu" class="menu hidden">
+          <div id="projectMenuList"></div>
+          <div class="menu-sep"></div>
+          <button class="menu-row" id="btnNewUniverse">+ Nuevo proyecto</button>
+          <div class="menu-sep"></div>
+          <button class="menu-row sm" id="btnExportBackup">Descargar respaldo (JSON)</button>
+          <a class="menu-row sm" href="./propuestas.html">Logo y nombre</a>
+          <div class="menu-status"><span id="saveStatusText">Sincronizado</span></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-workspace">
+      <!-- Secciones internas de un proyecto (cómic / webtoon / novela) -->
+      <div id="projectTabs" class="project-tabs hidden">
+        <nav class="main-nav">
+          <button class="nav-item" data-tab="dashboard"><span class="nav-text"><span>Resumen</span></span></button>
+          <button class="nav-item" data-tab="timeline"><span class="nav-text"><span>Cronología</span></span></button>
+          <button class="nav-item" data-tab="script"><span class="nav-text"><span>Guion</span></span></button>
+          <button class="nav-item" data-tab="composer"><span class="nav-text"><span>Maquetación</span></span></button>
+          <button class="nav-item" data-tab="vault"><span class="nav-text"><span>Imágenes</span></span></button>
+        </nav>
+        <div class="deck-quick-actions">
+          <button id="btnQuickUpload" class="btn-accent btn-sm">⬆ Subir imagen</button>
+          <button id="btnEditUniverse" class="btn-secondary btn-sm" title="Ajustes del proyecto">⚙</button>
+        </div>
+      </div>
+
+      <div class="tab-Stage">
+        <section id="tab-home" class="tab-pane active"></section>
+        <section id="tab-poem" class="tab-pane"></section>
+        <section id="tab-dashboard" class="tab-pane"></section>
+        <section id="tab-timeline" class="tab-pane"></section>
+        <section id="tab-script" class="tab-pane"></section>
+        <section id="tab-composer" class="tab-pane"></section>
+        <section id="tab-vault" class="tab-pane"></section>
+      </div>
+    </main>
+  </div>
+
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Título</h3>
+        <button id="btnCloseModal" class="btn-close">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+  <div id="toastContainer" class="toast-container"></div>
+  <input type="file" id="globalFileInput" accept="image/*" multiple class="hidden" />
+
+  <script src="./brand.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

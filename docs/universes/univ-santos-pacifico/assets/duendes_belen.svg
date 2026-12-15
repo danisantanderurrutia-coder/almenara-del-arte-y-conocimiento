@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+    <defs>
+      <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0b0714"/>
+        <stop offset="100%" stop-color="#291247"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="65%" cy="35%" r="58%">
+        <stop offset="0%" stop-color="#a855f7" stop-opacity="0.38"/>
+        <stop offset="100%" stop-color="#291247" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="900" height="650" fill="url(#g)"/>
+    <rect width="900" height="650" fill="url(#glow)"/>
+    <g stroke="#a855f7" stroke-opacity="0.18" stroke-width="1">
+      <line x1="0" y1="130" x2="900" y2="130"/>
+      <line x1="0" y1="260" x2="900" y2="260"/>
+      <line x1="0" y1="390" x2="900" y2="390"/>
+      <line x1="0" y1="520" x2="900" y2="520"/>
+      <line x1="225" y1="0" x2="225" y2="650"/>
+      <line x1="450" y1="0" x2="450" y2="650"/>
+      <line x1="675" y1="0" x2="675" y2="650"/>
+    </g>
+    <circle cx="660" cy="210" r="120" fill="none" stroke="#a855f7" stroke-width="2.5" stroke-opacity="0.45"/>
+    <polygon points="110,540 310,230 520,540" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-width="2"/>
+    <polygon points="370,540 600,170 830,540" fill="#ffffff" fill-opacity="0.05" stroke="#a855f7" stroke-width="2"/>
+    <rect x="44" y="458" width="812" height="156" rx="14" fill="#06080e" fill-opacity="0.84" stroke="#a855f7" stroke-opacity="0.6"/>
+    <text x="72" y="510" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">CAP. II: BELÉN (3.200 msnm) — El Campanario Maldito</text>
+    <text x="72" y="550" fill="#a855f7" font-family="monospace" font-size="16">Mayo de 1880 • Pachachos, Gentiles y el sacrificio en el altar altiplánico</text>
+    <text x="72" y="596" fill="#e2e8f0" font-family="Georgia, serif" font-style="italic" font-size="16">"Desde que empezó la guerra, pareciese que el diablo tomó control sobre ellos."</text>
+  </svg>

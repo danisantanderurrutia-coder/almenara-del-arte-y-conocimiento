@@ -1,0 +1,1524 @@
+{
+  "activeUniverseId": "univ-santos-pacifico",
+  "universes": [
+    {
+      "id": "univ-santos-pacifico",
+      "name": "La Historia de Santos: Guerra del Pacífico & Leyendas",
+      "format": "comic",
+      "genre": "Épica Histórica Naval / Realismo Mágico Oscuro",
+      "accentColor": "#f59e0b",
+      "bannerUrl": "/universes/univ-santos-pacifico/assets/banner_santos_pacifico.jpg",
+      "synopsis": "Santos, un joven de 19 años que se enrola buscando propósito en la Guerra del Pacífico, descubre tras quedar herido en Angamos que su padre pescador fue asesinado y envuelto en redes de pescar y su hermana ha desaparecido. Desertando entre el mar y el desierto altiplánico, enfrentará batallas navales, duendes antiguos (Pachachos) y tormentas de sangre para traer justicia a su familia.",
+      "globalPerspective": {
+        "premise": "Santos es un joven que siente que no tiene propósito en la vida y se siente vacío por lo mismo. Se une a la Guerra del Pacífico por Chile contra Perú y Bolivia y, estando allí, se entera de la tragedia que golpeó a su familia: su padre pescador aparece muerto, disparado y envuelto en redes de pescar; su hermana ha desaparecido con él y su hermano decide dejar a su madre en casa para salir a buscarla. Esa revelación lo lleva a desertar para cobrar venganza o traer justicia.",
+        "narrativeStructure": "La historia parte in media res con la escena en que Santos decide escapar en medio del desierto, pero luego nos transporta en flashback a cómo llegó a pelear en la guerra, sus conversaciones con Arturo Prat, el combate naval y la Batalla de Angamos (donde queda gravemente herido en el abdomen y llega al hospital de campaña donde recibe las cartas sobre su familia y decide desertar).",
+        "dualitiesAndSymbolism": "En medio de todo, el Mar y el Desierto. El mar actúa equilibrando al personaje y mostrando nuevas perspectivas de vida; los acuerdos tácitos que todos respetan en alta mar actúan como puente para la consciencia de Santos. El personaje parte siendo débil e indeciso, pero a través de la guerra, el terror místico del altiplano y las infortunas, deberá llevarse la mayor carga y convertirse en quien traiga orden y tranquilidad.",
+        "centralQuestion": "¿Qué es lo que vale la pena luchar y sacrificarlo todo? Cada personaje encarna una respuesta distinta a esta pregunta fundamental:",
+        "thematicAxes": [
+          {
+            "pillar": "Por la Familia",
+            "character": "Santos",
+            "description": "El deber de sangre, rescatar a su hermana desaparecida y esclarecer el asesinato de su padre pescador por encima de cualquier bandera."
+          },
+          {
+            "pillar": "Por la Patria",
+            "character": "Arturo Prat / Oficiales",
+            "description": "El sacrificio colectivo donde los corazones del batallón hacen flamear la bandera para proteger el futuro de todos."
+          },
+          {
+            "pillar": "Por Venganza / Justicia",
+            "character": "Hermano de Santos / Santos",
+            "description": "La herida abierta del padre envuelto en redes que empuja a cruzar la ley militar y convertirse en desertor."
+          },
+          {
+            "pillar": "Por Dios y la Fe",
+            "character": "El Guerrero de la Virgen",
+            "description": "Ex-minero devoto de la Virgen del Carmen en La Tirana que reza el rosario en marcha creyendo en una misión divina."
+          },
+          {
+            "pillar": "Por Plata y Trópico",
+            "character": "Mercenarios / Corsarios / Balleneros",
+            "description": "Quienes ven en el caos del Pacífico Sur una ruta de fortuna al margen de las naciones en guerra."
+          }
+        ],
+        "seasonsPlan": "Estructura proyectada en 2 Temporadas (formato de 12 tomos de ~21 páginas): Temporada 1 centrada en descubrir la verdad sobre la muerte del padre en el Norte (Guerra del Pacífico, Angamos, Altiplano de Belén, Desierto y Barco Ballenero Chino); Temporada 2 centrada en rescatar a la hermana en el Sur mitológico hasta enfrentar el misterio del Caleuche."
+      },
+      "aiStylePrompt": "historical graphic novel art style, 1879 War of the Pacific naval and desert aesthetic, gritty dark ink crosshatching, dramatic chiaroscuro, stormy ocean teal and blood crimson accents, windswept desert ochre, cinematic composition, Sergio Toppi and Frank Miller inspired linework, 8k",
+      "negativePrompt": "modern weapons, modern uniforms, cars, neon, 3d render, anime cute, plastic skin, watermark, blurry, deformed hands",
+      "aspectRatioDefault": "--ar 16:9",
+      "characters": [
+        {
+          "id": "char-santos",
+          "name": "Santos",
+          "role": "Protagonista / Artillero del Cochrane & Desertor",
+          "bio": "Joven chileno de 19 años de manos aún suaves de Valparaíso. Se enroló sintiéndose vacío; tras ser herido en Angamos y enterarse del asesinato de su padre pescador y el secuestro de su hermana, deserta para salvar a su familia.",
+          "aiPromptTags": "19 year old Chilean sailor and soldier in 1879 War of the Pacific, weathereddark blue wool naval tunic and desert campaign gear, expressive conflicted dark eyes, salt and coal smudges on face, graphic novel ink style",
+          "seedOrLora": "Eje Temático: POR LA FAMILIA | Arco: De joven indeciso a portador del orden",
+          "referenceAssetId": "asset-santos-banner"
+        },
+        {
+          "id": "char-prat",
+          "name": "Arturo Prat Chacón",
+          "role": "Mentor Moral / Contrapunto (La Patria)",
+          "bio": "Comandante y guía espiritual previo a la guerra. Representa el polo opuesto a Santos: la entrega absoluta por la Patria como escudo de las familias.",
+          "aiPromptTags": "19th century Chilean naval officer Arturo Prat on horseback, high forehead, thick dark beard, impeccable navy uniform with brass buttons and sword, inspiring stoic gaze",
+          "seedOrLora": "Eje Temático: POR LA PATRIA | 'No dejamos a nadie atrás'",
+          "referenceAssetId": "asset-angamos-cochrane"
+        },
+        {
+          "id": "char-bubba",
+          "name": "Bubba (El Amigo Chilote)",
+          "role": "Camarada de Armas / Sabiduría Mitológica del Sur",
+          "bio": "Soldado oriundo de Chiloé que acompaña a Santos en el ascenso al poblado altiplánico de Belén. Conoce los mitos de los duendes, del Trauco y del robo de mujeres en el mar.",
+          "aiPromptTags": "rugged 1880 Chilean infantryman from Chiloe, thick wool poncho over dusty uniform, superstitious intense gaze, carrying rifle and leading Andean pack llamas",
+          "seedOrLora": "Conexión Mítica: Leyendas del Trauco, los Gentiles y Chiloé",
+          "referenceAssetId": "asset-duendes-belen"
+        },
+        {
+          "id": "char-domingo",
+          "name": "Domingo",
+          "role": "Camarada Herido en la Deserción",
+          "bio": "Compañero de campaña que compartió el vino la noche anterior. Cae herido de bala en la pierna durante el escape en la tormenta de arena, poniendo a prueba la humanidad de Santos.",
+          "aiPromptTags": "wounded 19th century Chilean soldier in desert sandstorm, torn dusty uniform, bleeding leg, agonizing expression amidst blowing sand",
+          "seedOrLora": "Catalizador del Capítulo 'Tormenta de Sangre y Arena'",
+          "referenceAssetId": "asset-tormenta-escape"
+        },
+        {
+          "id": "char-ugarte",
+          "name": "Capitán Ugarte",
+          "role": "Comandante de la Caravana en el Desierto",
+          "bio": "Oficial implacable cuyo rostro en medio de la tempestad de arena refleja la ira y la muerte misma, ordenando abrir fuego contra los desertores.",
+          "aiPromptTags": "fierce 1880 military captain in a raging desert sandstorm, furious death-like expression, tattered officer coat, shouting orders through blowing dust",
+          "seedOrLora": "Antagonista Táctico en 'Tormenta de Sangre y Arena'",
+          "referenceAssetId": "asset-tormenta-escape"
+        },
+        {
+          "id": "char-grau",
+          "name": "Almirante Miguel Grau",
+          "role": "Comandante del Monitor Huáscar",
+          "bio": "El legendario caballero de los mares peruano que resiste hasta el final a bordo del Huáscar frente a Punta Angamos.",
+          "aiPromptTags": "Admiral Miguel Grau on the smoking deck of ironclad Huascar, 1879 Peruvian naval uniform, holding sword and Peruvian flag amidst cannon smoke and iron wreckage",
+          "seedOrLora": "Hito Histórico: Combate Naval de Angamos (8 oct 1879)",
+          "referenceAssetId": "asset-angamos-huascar"
+        },
+        {
+          "id": "char-guerrero-virgen",
+          "name": "El Guerrero de la Virgen",
+          "role": "Soldado Minero Devoto",
+          "bio": "Ex-minero flaco pero fibroso que juró devoción eterna en la fiesta de La Tirana. Reza constantemente un rosario mientras camina y cree que la Virgen del Carmen lo envió a la guerra.",
+          "aiPromptTags": "wiry strong 1880 Chilean miner turned soldier, wooden rosary wrapped around hands holding rifle, intense religious devotion in eyes, dusty kepi hat",
+          "seedOrLora": "Eje Temático: POR DIOS | Destino irónico en Belén",
+          "referenceAssetId": "asset-duendes-belen"
+        }
+      ],
+      "locations": [
+        {
+          "id": "loc-angamos",
+          "name": "Punta Angamos — Cubierta y Batería del Blindado Cochrane",
+          "description": "Mañana gris de octubre de 1879. El interior de la batería de hierro con cañones Armstrong es el vientre ardiente de una bestia llena de humo acre amarillento, hollín y sangre sobre madera astillada.",
+          "aiPromptTags": "1879 ironclad warship gun deck interior during battle of Angamos, massive Armstrong cannons firing through embrasures, thick yellow acrid gunpowder smoke, flying wood splinters, rough Pacific ocean outside"
+        },
+        {
+          "id": "loc-belen",
+          "name": "Pueblo Altiplánico de Belén y su Campanario Maldito (3.200 msnm)",
+          "description": "Caserío colonial andino fundado en 1625 en la precordillera de Arica. Calles empedradas silenciosas después de las 6 de la tarde, custodiadas por un campanario antiguo levantado sobre pactos de sangre con la Pachamama y habitado por Pachachos (Duendes Gentiles).",
+          "aiPromptTags": "ancient 17th century Andean stone village of Belen at 3200m altitude at dusk, eerie colonial stone bell tower, adobe houses, cobblestone streets, flickering candles inside dark rustic church, misty altiplano mountains"
+        },
+        {
+          "id": "loc-desierto-tormenta",
+          "name": "Pampa del Desierto en Tormenta de Arena",
+          "description": "Desierto implacable del norte donde el viento arranca cactus y piedras contra el cielo, reduciendo la visibilidad a sombras infernales y ráfagas de pólvora.",
+          "aiPromptTags": "blinding Atacama desert sandstorm in 1880, flying sand and uprooted cacti, dark silhouettes of fleeing soldiers and horses, ominous giant demonic eye formed in the swirling dust clouds"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tl-santos-1",
+          "dateLabel": "Hito 01 • Flashforward & Origen",
+          "lane": "Arco de Santos (Perspectiva Global)",
+          "title": "1. Sentirse Vacío y Enrolamiento",
+          "description": "Flashforward del escape en el desierto que conecta con el vacío existencial de Santos en Valparaíso y su decisión de enrolarse en la Guerra del Pacífico.",
+          "linkedEpisodeId": "ep-tormenta",
+          "color": "#94a3b8"
+        },
+        {
+          "id": "tl-santos-2",
+          "dateLabel": "Hito 02 • En Marcha al Puerto",
+          "lane": "Arco de Santos (Perspectiva Global)",
+          "title": "2. Conversaciones Previo a la Guerra (+ Prat) y Apodos",
+          "description": "Santos marcha rezagado dudando entre familia y deber. Arturo Prat a caballo lo alienta ('No dejamos a nadie atrás'). Por la noche, fogata de camaradería y apodos en el pelotón.",
+          "linkedEpisodeId": "ep-angamos",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "tl-santos-3",
+          "dateLabel": "Hito 03 • 21 de Mayo de 1879",
+          "lane": "Campaña Naval",
+          "title": "3. Combate Naval de Iquique (Esmeralda y Covadonga)",
+          "description": "El sacrificio de Prat que marca a fuego la memoria de Santos antes de ser destinado al blindado Almirante Cochrane.",
+          "linkedEpisodeId": "ep-angamos",
+          "color": "#0284c7"
+        },
+        {
+          "id": "tl-santos-4",
+          "dateLabel": "Hito 04 • Entreacto",
+          "lane": "Arco de Santos (Perspectiva Global)",
+          "title": "4. Recuperación y Romance",
+          "description": "Pausa entre combates donde Santos experimenta el afecto y vislumbra lo que significa tener algo propio que perder.",
+          "linkedEpisodeId": "ep-angamos",
+          "color": "#ec4899"
+        },
+        {
+          "id": "tl-santos-5",
+          "dateLabel": "Hito 05 • 8 de Octubre de 1879",
+          "lane": "Capítulos Listos en Producción",
+          "title": "5. Angamos (Capítulo Listo)",
+          "description": "Emboscada al Huáscar frente a Punta Angamos. Santos vive el horror de la batería del Cochrane, ve morir al cabo Riquelme y cae herido en el abdomen mientras Grau cae en su cubierta.",
+          "linkedEpisodeId": "ep-angamos",
+          "color": "#f59e0b"
+        },
+        {
+          "id": "tl-santos-6",
+          "dateLabel": "Hito 06 • Mayo de 1880 (Altiplano)",
+          "lane": "Capítulos Listos en Producción",
+          "title": "6. El Pueblo de los Duendes Gentiles (Capítulo Listo)",
+          "description": "En ruta secreta hacia el Morro de Arica, el pelotón pernocta en el campanario de Belén (3.200 msnm). Los Pachachos sabotean las armas, muere un soldado y realizan un aterrador sacrificio de sangre.",
+          "linkedEpisodeId": "ep-duendes",
+          "color": "#a855f7"
+        },
+        {
+          "id": "tl-santos-7",
+          "dateLabel": "Hito 07 • Desierto del Norte",
+          "lane": "Capítulos Listos en Producción",
+          "title": "7. Tormenta de Sangre y Arena — El Escape (Capítulo Listo)",
+          "description": "Enterado por cartas de que su padre fue asesinado en redes de pesca y su hermana desapareció, Santos deserta en plena tormenta de arena, vence su cobardía y rescata a Domingo en el caballo Tormenta.",
+          "linkedEpisodeId": "ep-tormenta",
+          "color": "#ef4444"
+        },
+        {
+          "id": "tl-santos-8",
+          "dateLabel": "Hito 08 • Costa de Iquique",
+          "lane": "Próximos Capítulos (Temporada 1 & 2)",
+          "title": "8. Barco Ballenero Chino (Liu Feng y Capitán Zhì Yáng)",
+          "description": "Tras dejar su uniforme en el desierto, Santos conoce a Liu Feng en una cantina de Iquique y se embarca en un colosal ballenero chino donde descubre pistas de las redes de pesca.",
+          "linkedEpisodeId": "ep-tormenta",
+          "color": "#10b981"
+        },
+        {
+          "id": "tl-santos-9",
+          "dateLabel": "Hito 09 • Mares del Sur",
+          "lane": "Próximos Capítulos (Temporada 1 & 2)",
+          "title": "9. El Caleuche (Desenlace Mítico)",
+          "description": "El viaje hacia el sur para rescatar a su hermana culmina en el encuentro con el buque fantasma del Caleuche y los pactos eternos del mar chileno.",
+          "linkedEpisodeId": "ep-duendes",
+          "color": "#06b6d4"
+        }
+      ],
+      "assets": [
+        {
+          "id": "asset-santos-banner",
+          "title": "Banner Oficial: Almirante Cochrane & Leyendas del Pacífico (Caballero Jaguar)",
+          "category": "panel",
+          "url": "/universes/univ-santos-pacifico/assets/banner_santos_pacifico.jpg",
+          "promptUsed": "Almirante Cochrane ironclad firing broadside cannons in a raging Pacific storm against pirate ships and giant sea serpents, comic book splash page",
+          "tags": [
+            "Banner Principal",
+            "Caballero Jaguar",
+            "Almirante Cochrane",
+            "Guerra del Pacífico"
+          ],
+          "createdAt": "2026-11-26T18:00:00Z"
+        },
+        {
+          "id": "asset-angamos-cochrane",
+          "title": "Cap. 1 Angamos — Batería del Blindado Cochrane",
+          "category": "panel",
+          "url": "/universes/univ-santos-pacifico/assets/angamos_cochrane.svg",
+          "promptUsed": "Inside the gun battery of Chilean ironclad Cochrane at Punta Angamos 1879, 19 year old sailor Santos clutching wooden rammer, Armstrong cannons firing, yellow smoke",
+          "tags": [
+            "Angamos",
+            "Cochrane",
+            "Santos"
+          ],
+          "createdAt": "2026-11-26T18:02:00Z"
+        },
+        {
+          "id": "asset-angamos-huascar",
+          "title": "Cap. 1 Angamos — El Huáscar y la Caída de Grau",
+          "category": "panel",
+          "url": "/universes/univ-santos-pacifico/assets/angamos_huascar.svg",
+          "promptUsed": "Damaged monitor Huascar listing to starboard in thick black smoke at Punta Angamos, Admiral Grau fallen on deck holding sword and Peruvian flag",
+          "tags": [
+            "Angamos",
+            "Huáscar",
+            "Grau"
+          ],
+          "createdAt": "2026-11-26T18:03:00Z"
+        },
+        {
+          "id": "asset-duendes-belen",
+          "title": "Cap. 2 Belén — El Campanario y los Duendes Gentiles",
+          "category": "panel",
+          "url": "/universes/univ-santos-pacifico/assets/duendes_belen.svg",
+          "promptUsed": "Andean village of Belen at 3200m altitude at night, colonial bell tower, Chilean soldiers terrified inside candlelit altar as black blood forms a black lamb head",
+          "tags": [
+            "Duendes Gentiles",
+            "Belén",
+            "Altiplano"
+          ],
+          "createdAt": "2026-11-26T18:04:00Z"
+        },
+        {
+          "id": "asset-tormenta-escape",
+          "title": "Cap. 3 Tormenta de Sangre y Arena — El Escape",
+          "category": "panel",
+          "url": "/universes/univ-santos-pacifico/assets/tormenta_escape.svg",
+          "promptUsed": "Raging desert sandstorm with demonic eye in the dust clouds, Santos rescuing wounded comrade Domingo on horseback amidst gunfire",
+          "tags": [
+            "Tormenta",
+            "Deserción",
+            "Domingo"
+          ],
+          "createdAt": "2026-11-26T18:05:00Z"
+        },
+        {
+          "id": "asset-santos-concept",
+          "title": "Concept Sheet: Santos (Entre el Mar y el Desierto)",
+          "category": "character",
+          "url": "/universes/univ-santos-pacifico/assets/santos_concept.svg",
+          "promptUsed": "Character concept sheet of Santos, 19-year-old Chilean sailor and desert deserter, War of the Pacific 1879",
+          "tags": [
+            "Santos",
+            "Protagonista"
+          ],
+          "createdAt": "2026-11-26T18:06:00Z"
+        }
+      ],
+      "episodes": [
+        {
+          "id": "ep-angamos",
+          "number": 1,
+          "title": "Capítulo I: Angamos (8 de Octubre de 1879)",
+          "type": "comic",
+          "status": "Guion Completo • 17 Cuadros Listos",
+          "synopsis": "Santos se enfrenta a la dificultad de tener que matar por primera vez a bordo del blindado Cochrane. Había pensado que sería fácil y que era un hombre hecho y derecho, pero la victoria sobre el Huáscar llega como una tragedia y un pesar. El hombre intenta dominar el mar, pero el mar lo domina a él.",
+          "historicalContext": "Enfoque y estética: Capítulo de acción naval, intensas contradicciones personales y escenas crudas a bordo de la batería del blindado Almirante Cochrane frente a Punta Angamos (8 de octubre de 1879). Las granadas perforantes Palliser y los cañones Armstrong convierten la cubierta en el vientre de una bestia furiosa.",
+          "proseContent": "RESUMEN Y NARRATIVA:\nSantos se enfrenta a la dificultad de tener que matar por primera vez. Había pensado que sería fácil y que era un hombre hecho y derecho. Pero la victoria sobre el Huáscar llega como una tragedia y un pesar.\nEnfoque y estética: Capítulo de acción, intensas contradicciones personales y escenas crudas. El hombre intenta dominar el mar, pero el mar lo domina a él.\n\n[[ILUSTRACION:asset-santos-banner|El blindado Almirante Cochrane abriendo fuego en medio de la tempestad del Pacífico]]\n\nCuadro 1. Tres barcos perseguían al Huáscar desde el sur, pero era sólo un señuelo.\nCuadro 2. El Huáscar se mueve por la costa a toda velocidad pensando haber escapado como siempre y continuar con su dirección al norte para guarecerse y abastecerse.\nCuadro 3. El navío sorpresa —el blindado Cochrane, donde se transportaba Santos al norte— le sale al encuentro. Mientras Santos y el resto se preparan para el combate, viene a su mente el recuerdo de su amigo Arturo Prat.\nCuadro 4. El olor a carbón quemado y salitre era lo único familiar en aquella mañana gris frente a Punta Angamos.\nCuadro 5. Santos, con apenas diecinueve años y las manos aún suaves de quien solo había baldeado cubiertas en Valparaíso, aferraba el atacador de madera contra su pecho como si pudiera detener los temblores de sus rodillas.\nCuadro 6. A través de la tronera del blindado Cochrane, la silueta baja y oscura del Huáscar parecía un fantasma de hierro deslizándose sobre el oleaje pesado. Nadie le había advertido sobre el sonido.\nCuadro 7. Cuando la primera andanada del Cochrane estalló, el mundo entero se partió en dos. La onda expansiva golpeó el pecho de Santos como la coz de una mula, arrancándole el aire de los pulmones y dejándolo sordo bajo un pitido agudo y enloquecedor.\nCuadro 8. La batería se llenó al instante de un humo acre y amarillento que quemaba la garganta y cegaba los ojos. Antes de que pudiera soltar el atacador, un estruendo metálico sacudió la cubierta bajo sus botas: un proyectil peruano acababa de impactar contra el blindaje exterior.\nCuadro 9. El horror entró por la tronera en forma de lluvia roja. Una granada enemiga estalló cerca de la pieza contigua y la metralla barrió a los artilleros como una guadaña invisible.\nCuadro 10. Santos vio caer a Riquelme, el cabo que minutos antes le había dado una palmada en el hombro; ahora no tenía rostro, solo una masa oscura que empapaba la madera astillada.\nCuadro 11. El grito de Santos se perdió en el rugido de los cañones Armstrong volviendo a disparar. El retroceso de las cureñas de hierro aplastaba miembros, los hombres pisaban la sangre resbaladiza para seguir cargando pólvora, y el calor infernal de los tubos convertía la batería en el vientre de una bestia furiosa.\nCuadro 12. —¡Fuego, carajo, fuego! —bramaba un oficial con la guerrera desgarrada y la cara negra de hollín, empujando a Santos hacia el cañón.\nCuadro 13. Aturdido, moviéndose por puro terror animal, cargó, limpió y se apartó una y otra vez mientras las granadas perforantes de Palliser cruzaban los pocos cientos de metros que separaban a ambos colosos.\nCuadro 14. Cada impacto contra el Huáscar arrancaba chispas cegadoras y planchas enteras de acero. A través de los jirones de humo negro, Santos alcanzó a ver la cubierta del monitor enemigo convertida en un matadero humeante: su torre de mando hecha pedazos, el palo mayor partido y el casco escorándose violentamente hacia estribor, tragando agua por las brechas abiertas bajo su línea de flotación.\nCuadro 15. Cuando los cañones del Cochrane finalmente cesaron su martilleo, el silencio cayó sobre el mar con el peso de una lápida. Santos se desplomó junto a la cureña, temblando, cubierto de sangre; se tocó el abdomen y notó que estaba empapado. No sentía nada, sus manos ya dejaban de funcionarle; se abrió el uniforme como pudo para encontrar un agujero del que brotaba el licor rojo.\nCuadro 16. Santos se desmayó. Frente a ellos, el legendario buque se inclinaba con un gemido de hierros retorcidos, vencido y agónico, hundiéndose inexorablemente en las aguas heladas del Pacífico mientras el humo negro terminaba de tragarlo.\nCuadro 17. Sobre la cubierta, el comandante Grau cae junto a su barco. Yace muerto, sosteniendo su espada y la bandera peruana en la mano.",
+          "proseIllustrations": [
+            "asset-santos-banner",
+            "asset-angamos-cochrane",
+            "asset-angamos-huascar"
+          ],
+          "pages": [
+            {
+              "id": "page-ang-1",
+              "pageNumber": 1,
+              "layoutTemplate": "grid-4",
+              "gutterSize": 12,
+              "pageBackground": "#05070c",
+              "borderColor": "#f59e0b",
+              "panels": [
+                {
+                  "id": "pan-ang-1",
+                  "panelNumber": 1,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Vista aérea marítima (High Angle)",
+                  "locationId": "loc-angamos",
+                  "characterIds": [],
+                  "actionDescription": "Cuadro 1: Tres barcos chilenos persiguen al monitor Huáscar desde el sur entre la bruma del Pacífico, actuando como señuelo.",
+                  "lightingMood": "Mañana gris sobre oleaje pesado de plomo y espuma blanca",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-santos-banner",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-1",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "8 DE OCTUBRE DE 1879. TRES BARCOS PERSEGUÍAN AL HUÁSCAR DESDE EL SUR... PERO ERA SÓLO UN SEÑUELO.",
+                      "x": 6,
+                      "y": 8,
+                      "width": 78
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-2",
+                  "panelNumber": 2,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Ras del mar (Low Waterline Angle)",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-grau"
+                  ],
+                  "actionDescription": "Cuadro 2: El monitor Huáscar avanza a toda máquina cortando las olas cerca de la costa, creyendo haber burlado el cerco para dirigirse al norte.",
+                  "lightingMood": "Humo de carbón denso saliendo de la chimenea, mar grisáceo",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-angamos-huascar",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-2",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "EL HUÁSCAR CORRÍA AL NORTE PENSANDO HABER ESCAPADO COMO SIEMPRE.",
+                      "x": 8,
+                      "y": 68,
+                      "width": 80
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-3",
+                  "panelNumber": 3,
+                  "shotType": "Sobre el Hombro (Over-the-Shoulder)",
+                  "cameraAngle": "Contrapicado épico",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos",
+                    "char-prat"
+                  ],
+                  "actionDescription": "Cuadro 3: El blindado Cochrane sale sorpresivamente al encuentro en Punta Angamos. Mientras Santos se prepara para el combate en cubierta, emerge en el cielo gris el recuerdo de su amigo Arturo Prat.",
+                  "lightingMood": "Contraste entre el acero frío del Cochrane y la silueta luminosa del recuerdo de Prat",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-angamos-cochrane",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-3",
+                      "type": "thought",
+                      "speaker": "SANTOS (RECUERDO DE PRAT)",
+                      "text": "Nuestros corazones rugiendo juntos son el viento que hace flamear la bandera...",
+                      "x": 8,
+                      "y": 62,
+                      "width": 82
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-4",
+                  "panelNumber": 4,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Nivel del mar (Eye Level)",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 4: Mañana gris frente a Punta Angamos. Las chimeneas del blindado escupen humo negro con olor a carbón quemado y salitre.",
+                  "lightingMood": "Neblina marina densa, tonos azul acero y ceniza",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-angamos-cochrane",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-4",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "EL OLOR A CARBÓN QUEMADO Y SALITRE ERA LO ÚNICO FAMILIAR EN AQUELLA MAÑANA GRIS FRENTE A PUNTA ANGAMOS.",
+                      "x": 6,
+                      "y": 10,
+                      "width": 84
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "page-ang-2",
+              "pageNumber": 2,
+              "layoutTemplate": "grid-4",
+              "gutterSize": 12,
+              "pageBackground": "#05070c",
+              "borderColor": "#f59e0b",
+              "panels": [
+                {
+                  "id": "pan-ang-5",
+                  "panelNumber": 5,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Frontal cercano",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 5: Santos, con apenas 19 años y manos aún suaves de Valparaíso, aferra el atacador de madera contra su pecho intentando frenar el temblor de sus rodillas.",
+                  "lightingMood": "Penumbra interior de la batería de hierro, luz fría entrando por la tronera",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-santos-concept",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-5",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "CON APENAS DIECINUEVE AÑOS, SANTOS AFERRABA EL ATACADOR DE MADERA COMO SI PUDIERA DETENER EL TEMBLOR DE SUS RODILLAS.",
+                      "x": 6,
+                      "y": 64,
+                      "width": 86
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-6",
+                  "panelNumber": 6,
+                  "shotType": "Primerísimo Primer Plano (Extreme Close-Up)",
+                  "cameraAngle": "A través de la tronera (POV)",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 6: Vista a través de la estrecha tronera de hierro del Cochrane: a lo lejos, la silueta baja y oscura del Huáscar parece un fantasma de hierro sobre el oleaje pesado.",
+                  "lightingMood": "Marco negro de hierro recortando el mar tormentoso",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-angamos-huascar",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-6",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "EL HUÁSCAR PARECÍA UN FANTASMA DE HIERRO. NADIE LE HABÍA ADVERTIDO SOBRE EL SONIDO.",
+                      "x": 8,
+                      "y": 12,
+                      "width": 82
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-7",
+                  "panelNumber": 7,
+                  "shotType": "Plano Holandés / Inclinado (Dutch Angle)",
+                  "cameraAngle": "Impacto frontal explosivo",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 7: La primera andanada del Cochrane estalla. El mundo se parte en dos y la onda expansiva golpea el pecho de Santos como la coz de una mula, dejándolo sordo bajo un pitido agudo.",
+                  "lightingMood": "Fogonazo blanco y naranja cegador, líneas cinéticas de onda de choque",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-santos-banner",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-7a",
+                      "type": "sfx",
+                      "speaker": "SFX",
+                      "text": "¡KRAKOOM!",
+                      "x": 12,
+                      "y": 10,
+                      "width": 55
+                    },
+                    {
+                      "id": "b-ang-7b",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "EL MUNDO SE PARTIÓ EN DOS. LA ONDA EXPANSIVA LE ARRANCÓ EL AIRE DE LOS PULMONES.",
+                      "x": 8,
+                      "y": 68,
+                      "width": 82
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-8",
+                  "panelNumber": 8,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Picado caótico",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 8: La batería se inunda de humo acre amarillento que quema la garganta. Un proyectil peruano impacta con estruendo metálico contra el blindaje exterior sacudiendo las botas de Santos.",
+                  "lightingMood": "Humo amarillo sulfuroso, chispas metálicas y vibración extrema",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-angamos-cochrane",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-8a",
+                      "type": "sfx",
+                      "speaker": "SFX",
+                      "text": "¡CLANG-BOOM!",
+                      "x": 14,
+                      "y": 12,
+                      "width": 50
+                    },
+                    {
+                      "id": "b-ang-8b",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "UN PROYECTIL PERUANO ACABABA DE IMPACTAR CONTRA EL BLINDAJE EXTERIOR.",
+                      "x": 8,
+                      "y": 70,
+                      "width": 82
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "page-ang-3",
+              "pageNumber": 3,
+              "layoutTemplate": "grid-4",
+              "gutterSize": 12,
+              "pageBackground": "#05070c",
+              "borderColor": "#f59e0b",
+              "panels": [
+                {
+                  "id": "pan-ang-9",
+                  "panelNumber": 9,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Lateral dramático",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 9: El horror entra por la tronera en forma de lluvia roja. Una granada enemiga estalla cerca de la pieza contigua y la metralla barre a los artilleros como una guadaña invisible.",
+                  "lightingMood": "Siluetas negras recortadas contra fuego carmesí y astillas volando",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-angamos-cochrane",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-9",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "EL HORROR ENTRÓ POR LA TRONERA EN FORMA DE LLUVIA ROJA. LA METRALLA BARRIÓ A LOS ARTILLEROS COMO UNA GUADAÑA INVISIBLE.",
+                      "x": 6,
+                      "y": 10,
+                      "width": 86
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-10",
+                  "panelNumber": 10,
+                  "shotType": "Primerísimo Primer Plano (Extreme Close-Up)",
+                  "cameraAngle": "Picado sobre cubierta",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 10: El rostro desencajado de Santos al ver caer al cabo Riquelme —quien minutos antes le había dado una palmada en el hombro— sobre la madera astillada empapada en sangre.",
+                  "lightingMood": "Sombras de tinta negra profunda y reflejo rojo en las pupilas de Santos",
+                  "aspectRatio": "--ar 1:1",
+                  "assetId": "asset-santos-concept",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-10",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "VIO CAER A RIQUELME, EL CABO QUE MINUTOS ANTES LE HABÍA DADO UNA PALMADA EN EL HOMBRO.",
+                      "x": 8,
+                      "y": 68,
+                      "width": 84
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-11",
+                  "panelNumber": 11,
+                  "shotType": "Plano Americano (Cowboy Shot)",
+                  "cameraAngle": "Contrapicado infernal",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 11: El grito de Santos se pierde en el rugido de los cañones Armstrong. El retroceso de las cureñas de hierro, la sangre resbaladiza y el calor convierten la batería en el vientre de una bestia furiosa.",
+                  "lightingMood": "Brillo incandescente de cañones calientes, humo negro y sudor",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-angamos-cochrane",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-11",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "EL CALOR INFERNAL DE LOS TUBOS CONVERTÍA LA BATERÍA EN EL VIENTRE DE UNA BESTIA FURIOSA.",
+                      "x": 8,
+                      "y": 66,
+                      "width": 84
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-12",
+                  "panelNumber": 12,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Frontal agresivo",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 12: Un oficial con la guerrera desgarrada y la cara negra de hollín empuja violentamente al joven artillero hacia el cañón entre el humo.",
+                  "lightingMood": "Chispas naranjas y contraste extremo en el rostro tiznado de hollín",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-santos-banner",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-12",
+                      "type": "speech",
+                      "speaker": "OFICIAL DE BATERÍA",
+                      "text": "—¡FUEGO, CARAJO, FUEGO!",
+                      "x": 12,
+                      "y": 14,
+                      "width": 72
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "page-ang-4",
+              "pageNumber": 4,
+              "layoutTemplate": "manga-4",
+              "gutterSize": 12,
+              "pageBackground": "#05070c",
+              "borderColor": "#f59e0b",
+              "panels": [
+                {
+                  "id": "pan-ang-13",
+                  "panelNumber": 13,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Lateral dinámico",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 13 y 14: Moviéndose por puro terror animal, Santos carga y limpia el cañón mientras las granadas Palliser arrancan chispas cegadoras y planchas de acero al Huáscar, cuya torre de mando humea destrozada y su casco se escora a estribor.",
+                  "lightingMood": "Chispas blancas sobre acero perforado y columnas de humo negro",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-angamos-huascar",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-13",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "CADA IMPACTO CONTRA EL HUÁSCAR ARRANCABA PLANCHAS DE ACERO. SU TORRE DE MANDO HECHA PEDAZOS, EL CASCO ESCORÁNDOSE VIOLENTAMENTE A ESTRIBOR.",
+                      "x": 6,
+                      "y": 10,
+                      "width": 86
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-15",
+                  "panelNumber": 15,
+                  "shotType": "Primerísimo Primer Plano (Extreme Close-Up)",
+                  "cameraAngle": "Picado íntimo",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 15: Los cañones cesan y cae un silencio de lápida. Santos se desploma junto a la cureña temblando, se abre el uniforme con manos entumecidas y descubre en su abdomen una herida de la que brota sangre caliente.",
+                  "lightingMood": "Luz cenital pálida entre el humo, manos manchadas de carmesí",
+                  "aspectRatio": "--ar 1:1",
+                  "assetId": "asset-santos-concept",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-15",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "EL SILENCIO CAYÓ CON EL PESO DE UNA LÁPIDA. SE ABRIÓ EL UNIFORME Y ENCONTRÓ UN AGUJERO DEL QUE BROTABA EL LICOR ROJO.",
+                      "x": 8,
+                      "y": 62,
+                      "width": 84
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-16",
+                  "panelNumber": 16,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Ras de cubierta",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 16: Santos cae desmayado sobre la cubierta del Cochrane mientras al fondo el Huáscar gime entre hierros retorcidos, vencido y envuelto en humo negro sobre las aguas heladas del Pacífico.",
+                  "lightingMood": "Aguas oscuras del Pacífico tragando el humo negro",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-angamos-huascar",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-16",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "SANTOS SE DESMAYÓ MIENTRAS EL LEGENDARIO BUQUE GEMÍA ENTRE HIERROS RETORCIDOS.",
+                      "x": 8,
+                      "y": 64,
+                      "width": 82
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-ang-17",
+                  "panelNumber": 17,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Contrapicado solemne y trágico",
+                  "locationId": "loc-angamos",
+                  "characterIds": [
+                    "char-grau"
+                  ],
+                  "actionDescription": "Cuadro 17: Sobre la cubierta humeante e inclinada del Huáscar, el comandante Miguel Grau yace caído junto a su buque, sosteniendo aún su espada y la bandera peruana en la mano.",
+                  "lightingMood": "Rayo de luz grisácea atravesando la cortina de humo negro sobre la bandera",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-angamos-huascar",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-ang-17",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "SOBRE LA CUBIERTA, EL COMANDANTE GRAU CAE JUNTO A SU BARCO, SOSTENIENDO SU ESPADA Y LA BANDERA PERUANA EN LA MANO.",
+                      "x": 6,
+                      "y": 68,
+                      "width": 88
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ep-duendes",
+          "number": 2,
+          "title": "Capítulo II: El Pueblo de los Duendes Gentiles (Belén, Mayo 1880)",
+          "type": "comic",
+          "status": "Guion Completo • Introducción + 18 Cuadros Listos",
+          "synopsis": "En mayo de 1880, marchando por el altiplano hacia el Morro de Arica, el destacamento de Santos y su amigo chilote Bubba pernocta en el campanario de Belén (3.200 msnm). Allí son asediados por los Pachachos (Duendes Gentiles) y fuerzas oscuras que exigen un sacrificio de sangre en el altar.",
+          "historicalContext": "INTRODUCCIÓN HISTÓRICA Y FOLCLÓRICA (BELÉN, 3.200 MSNM):\n• Los Pachachos o Gentiles: En la zona altiplánica de Arica y Parinacota se encuentra Belén, fundado por españoles en 1625 sobre orígenes ancestrales. Sus habitantes relatan que allí cohabitan los Pachachos o Gentiles: figuras pequeñas, de cuerpo ancho y cabezas grandes como niños antiguos, cuyos pasos se escuchan al caer la noche.\n• El Campanario Maldito y Pactos con la Pachamama: Su antiguo campanario carga con la maldición del desamor para las mujeres que lo pisan y la leyenda sombría de haber sido levantado mediante antiguos sacrificios de sangre a la Pachamama para resistir terremotos, cerca de un 'mal paraje' donde se manifestaba el diablo.\n• Contexto Guerra del Pacífico (Mayo 1880): Antes del Tratado de 1929, Belén pertenecía a la República del Perú y servía de ruta de paso y abastecimiento precordillerano a 140 km del Morro de Arica, preparando el asalto final de Pedro Lagos contra la guarnición de Francisco Bolognesi el 7 de junio de 1880.",
+          "proseContent": "INTRODUCCIÓN AL CAPÍTULO DE LOS DUENDES GENTILES:\nEn la zona altiplánica del norte (Región de Arica y Parinacota) se encuentra Belén, situado a 3.200 metros de altura. Fundado en 1625, la tradición oral afirma que allí habitan los Pachachos o Gentiles: seres pequeños de cuerpo ancho y cabezas grandes como niños antiguos. Su monumento más icónico es el Campanario Maldito, levantado según la leyenda bajo antiguos sacrificios de sangre a la Pachamama cerca de un \"mal paraje\" donde se manifestaba el diablo.\nEn mayo de 1880, durante la Guerra del Pacífico, un destacamento chileno marchaba por el altiplano para caer por sorpresa desde el noreste sobre el Morro de Arica en coordinación con las tropas de Pedro Lagos. No obstante, este destacamento jamás llegaría a Arica.\n\n[[ILUSTRACION:asset-duendes-belen|El antiguo campanario de piedra de Belén bajo la noche altiplánica]]\n\nCuadro 1. Dos llamas por cada tres soldados servían para llevarlas lado a lado y así cubrir la silueta de los soldados mientras avanzaban por el desierto altiplánico.\nCuadro 2. En aquella marcha hacia el norte, los comandantes debieron abastecer al pelotón y el capitán ordenó revisar el poblado de Belén.\nCuadro 3. El poblado de Belén era un pueblo pequeño, humilde y alejado de la mano de Dios, lo suficientemente apartado para no alertar sobre los movimientos hacia Arica.\nCuadro 4. Llegaron allí un sábado por la noche; los animales se encontraban tan agitados que dejaron los caballos, las llamas y las alpacas amarrados a la salida del pueblo.\nCuadro 5. Mientras caminaban por las calles empedradas se preguntaban por qué estaba todo tan vacío, decidiendo descansar dentro de la iglesia y su campanario.\nCuadro 6. Sólo una abuela sale al paso y les advierte que todos se esconden después de las 6 de la tarde: el pueblo siempre ha tenido duendes y antes eran gentiles, pero desde que empezó la guerra parece que el diablo tomó control sobre ellos y ahora sólo hacen el mal. Los soldados no le creen.\nCuadro 7. Dentro de la iglesia se escuchan pisadas rápidas de un lado a otro, caen figuras y cajas, y afuera las alpacas enloquecen. Bubba, el amigo chilote de Santos, exclama: \"Yo conozco esto, lo he visto antes, ¡son DUENDES!\".\nCuadro 8. Los soldados discuten tensos entre el miedo, la incredulidad y la preocupación mientras siguen cayendo objetos en la penumbra.\nCuadro 9. \"¡Ahí están!\", \"¡Esas weas no existen!\". Los duendes roban municiones y provisiones en la oscuridad, desatando el caos en el pelotón.\nCuadro 10. Los soldados más creyentes (como el Guerrero de la Virgen) proponen calmar a los duendes dejando un sacrificio en el santuario, pero el capitán se niega.\nCuadro 11. De pronto se apagan todas las velas y reina un silencio sepulcral. Los duendes hacen que los rifles se disparen solos en la oscuridad y muere uno de los soldados. El pelotón se agolpa aterrorizado contra las puertas intentando huir.\nCuadro 12. El capitán traba la puerta, obliga a los hombres a recuperar la calma y acepta hacer caso a los soldados cristianos realizando un sacrificio.\nCuadro 13. Santos y su amigo Bubba van a buscar una alpaca y una llama a la salida del pueblo; mientras caminan de regreso, sienten cómo los duendes los siguen entre las sombras.\nCuadro 14. En el trayecto con los animales, Bubba (chilote) le cuenta historias del mar del sur y del robo de mujeres por parte del Trauco. Santos piensa estremecido que quizá su hermana desaparecida fue robada por él.\nCuadro 15. Conducen y amarran a la llama y a la alpaca una junto a la otra; los animales forcejean resistiéndose a estar allí.\nCuadro 16. Los soldados cristianos ejecutan el rito en el altar: al cortarles el cuello, la sangre brota hirviente como un grifo y salpica las piernas de un soldado, quien grita de dolor mientras la tela de su pantalón se deshace en humo. Todas las figuras religiosas caen a la vez, las llamas de las velas se agigantan hasta el techo y el viento abre las puertas formando un remolino de fuego sobre el altar.\nCuadro 17. Ante el terror del pelotón, la llama y la alpaca convulsionan con ojos rojos expulsando humo por la nariz. La sangre se vuelve negra sobre el empedrado y al correr entre las piedras forma la cabeza de un cordero negro, que al cerrarse se deshace en humo desapareciendo por completo.\nCuadro 18. Soldados y capitanes huyen en la noche altiplánica jurando jamás volver a Belén.",
+          "proseIllustrations": [
+            "asset-duendes-belen"
+          ],
+          "pages": [
+            {
+              "id": "page-due-1",
+              "pageNumber": 1,
+              "layoutTemplate": "cinematic-3",
+              "gutterSize": 12,
+              "pageBackground": "#07050c",
+              "borderColor": "#a855f7",
+              "panels": [
+                {
+                  "id": "pan-due-1",
+                  "panelNumber": 1,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Lateral a ras de estepa",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos",
+                    "char-bubba"
+                  ],
+                  "actionDescription": "Cuadros 1-3: Mayo de 1880. El destacamento chileno avanza camuflado por el altiplano hacia Arica llevando dos llamas por cada tres soldados para cubrir su visual, hasta avistar al atardecer el aislado poblado colonial de Belén a 3.200 metros de altura.",
+                  "lightingMood": "Cielo crepuscular violeta y ocre sobre la puna andina",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-1",
+                      "type": "caption",
+                      "speaker": "CRÓNICA DEL ALTIPLANO (MAYO 1880)",
+                      "text": "DOS LLAMAS POR CADA TRES SOLDADOS CUBRÍAN LA VISUAL EN MARCHA HACIA ARICA... PERO ESTE DESTACAMENTO JAMÁS LLEGARÍA AL MORRO.",
+                      "x": 6,
+                      "y": 8,
+                      "width": 86
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-due-2",
+                  "panelNumber": 2,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Contrapicado hacia el campanario",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos",
+                    "char-bubba"
+                  ],
+                  "actionDescription": "Cuadros 4-5: Sábado por la noche. Tras dejar a las llamas y caballos agitados a la entrada del pueblo vacío, el pelotón entra a refugiarse en la antigua iglesia y su campanario de piedra.",
+                  "lightingMood": "Sombras alargadas de piedra colonial y silencio sepulcral",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-2",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "BELÉN ESTABA DESIERTO. LOS ANIMALES AGITADOS QUEDARON AFUERA Y EL PELOTÓN ENTRÓ A DESCANSAR AL CAMPANARIO.",
+                      "x": 8,
+                      "y": 64,
+                      "width": 84
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-due-3",
+                  "panelNumber": 3,
+                  "shotType": "Primerísimo Primer Plano (Extreme Close-Up)",
+                  "cameraAngle": "Frontal inquietante",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 6: Una anciana andina envuelta en mantos oscuros les sale al paso en la penumbra de la calle empedrada, advirtiéndoles por qué todos se esconden después de las seis de la tarde.",
+                  "lightingMood": "Luz de vela temblorosa iluminando las arrugas profundas de la abuela",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-3",
+                      "type": "speech",
+                      "speaker": "ABUELA DE BELÉN",
+                      "text": "—Aquí todos se esconden tras las seis. Siempre hubo duendes gentiles... pero con la guerra, el diablo tomó control de ellos.",
+                      "x": 8,
+                      "y": 58,
+                      "width": 84
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "page-due-2",
+              "pageNumber": 2,
+              "layoutTemplate": "grid-4",
+              "gutterSize": 12,
+              "pageBackground": "#07050c",
+              "borderColor": "#a855f7",
+              "panels": [
+                {
+                  "id": "pan-due-4",
+                  "panelNumber": 4,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Picado desde las vigas",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos",
+                    "char-bubba"
+                  ],
+                  "actionDescription": "Cuadros 7-8: Dentro de la iglesia se oyen pisadas veloces, caen figuras religiosas y cajas mientras afuera las alpacas chillan enloquecidas. Bubba alerta al grupo.",
+                  "lightingMood": "Velas parpadeantes y pequeñas sombras deformes de cabezas grandes (Pachachos) en los rincones",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-4",
+                      "type": "speech",
+                      "speaker": "BUBBA (CHILOTE)",
+                      "text": "—¡Yo conozco esto, lo he visto antes en mi tierra... son DUENDES!",
+                      "x": 10,
+                      "y": 64,
+                      "width": 80
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-due-5",
+                  "panelNumber": 5,
+                  "shotType": "Plano Americano (Cowboy Shot)",
+                  "cameraAngle": "Plano Holandés inclinado",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos",
+                    "char-guerrero-virgen"
+                  ],
+                  "actionDescription": "Cuadros 9-10: Caos en la nave de la iglesia: pequeñas manos invisibles arrastran municiones y provisiones. El Guerrero de la Virgen con su rosario ruega hacer un sacrificio en el santuario, pero el capitán se niega.",
+                  "lightingMood": "Claroscuro dramático, cajas de balas abiertas por el suelo",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-5a",
+                      "type": "speech",
+                      "speaker": "SOLDADO INCRÉDULO",
+                      "text": "—¡Ahí están! —¡Esas weas no existen, nos roban la munición!",
+                      "x": 8,
+                      "y": 10,
+                      "width": 82
+                    },
+                    {
+                      "id": "b-due-5b",
+                      "type": "speech",
+                      "speaker": "GUERRERO DE LA VIRGEN",
+                      "text": "—Mi capitán, hay que dejar un sacrificio en el altar, si Dios quiere...",
+                      "x": 10,
+                      "y": 66,
+                      "width": 80
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-due-6",
+                  "panelNumber": 6,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Contrapicado en tinieblas",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 11: Se apagan todas las velas de golpe. En la oscuridad absoluta, los duendes hacen que los rifles se disparen solos; un fogonazo ilumina a un soldado cayendo muerto mientras el resto se agolpa contra las puertas.",
+                  "lightingMood": "Oscuridad negra rota únicamente por el fogonazo rojo de un rifle disparado en el suelo",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-6a",
+                      "type": "sfx",
+                      "speaker": "SFX",
+                      "text": "¡BANG! ¡CRACK!",
+                      "x": 14,
+                      "y": 12,
+                      "width": 52
+                    },
+                    {
+                      "id": "b-due-6b",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "LAS VELAS SE APAGARON. LOS RIFLES SE DISPARARON SOLOS EN LA TINIEBLA Y CAYÓ MUERTO EL QUE TENÍA MÁS MIEDO.",
+                      "x": 6,
+                      "y": 66,
+                      "width": 86
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-due-7",
+                  "panelNumber": 7,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Frontal tenso",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos",
+                    "char-bubba"
+                  ],
+                  "actionDescription": "Cuadro 12: El capitán traba las pesadas puertas de madera de la iglesia y, pálido, ordena acatar a los soldados cristianos y preparar un sacrificio inmediato.",
+                  "lightingMood": "Sudor frío iluminado por una sola cerilla recién encendida",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-7",
+                      "type": "speech",
+                      "speaker": "CAPITÁN",
+                      "text": "—¡Traben la puerta y cálmense! Haremos caso a los cristianos... traigan animales para el sacrificio.",
+                      "x": 8,
+                      "y": 62,
+                      "width": 84
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "page-due-3",
+              "pageNumber": 3,
+              "layoutTemplate": "cinematic-3",
+              "gutterSize": 12,
+              "pageBackground": "#07050c",
+              "borderColor": "#a855f7",
+              "panels": [
+                {
+                  "id": "pan-due-8",
+                  "panelNumber": 8,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Lateral nocturno por callejón andino",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos",
+                    "char-bubba"
+                  ],
+                  "actionDescription": "Cuadros 13-14: Santos y Bubba conducen una llama y una alpaca atadas por el borde del pueblo bajo la mirada acechante de pequeñas siluetas de Pachachos en los muros. Bubba le habla del Trauco y el robo de mujeres en el mar.",
+                  "lightingMood": "Luz de luna fría sobre muros de adobe, ojos diminutos brillando en la sombra",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-8a",
+                      "type": "speech",
+                      "speaker": "BUBBA (CHILOTE)",
+                      "text": "—En mi isla el Trauco y los brujos del mar se roban a las mujeres sin dejar rastro, Santos...",
+                      "x": 6,
+                      "y": 10,
+                      "width": 62
+                    },
+                    {
+                      "id": "b-due-8b",
+                      "type": "thought",
+                      "speaker": "SANTOS",
+                      "text": "¿Y si mi hermana desaparecida fue llevada así cuando mataron a mi padre?",
+                      "x": 28,
+                      "y": 68,
+                      "width": 66
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-due-9",
+                  "panelNumber": 9,
+                  "shotType": "Plano Americano (Cowboy Shot)",
+                  "cameraAngle": "Contrapicado demoníaco en el altar",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos",
+                    "char-guerrero-virgen"
+                  ],
+                  "actionDescription": "Cuadros 15-16: Al degollar la alpaca y la llama amarradas en el altar, la sangre brota hirviente quemando y deshaciendo en humo el pantalón de un soldado. Las estatuas religiosas caen, las velas suben hasta el techo y un remolino de fuego gira arriba.",
+                  "lightingMood": "Llamas gigantescas color púrpura y carmesí alcanzando el techo del altar",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-9a",
+                      "type": "sfx",
+                      "speaker": "SFX",
+                      "text": "¡FWOOSH-KRAAK!",
+                      "x": 12,
+                      "y": 10,
+                      "width": 58
+                    },
+                    {
+                      "id": "b-due-9b",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "LA SANGRE QUEMABA COMO ÁCIDO. CAYERON TODAS LAS IMÁGENES DE SANTOS Y UN REMOLINO DE FUEGO CORONÓ EL ALTAR.",
+                      "x": 6,
+                      "y": 64,
+                      "width": 88
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-due-10",
+                  "panelNumber": 10,
+                  "shotType": "Primerísimo Primer Plano (Extreme Close-Up)",
+                  "cameraAngle": "Cenital sobre el empedrado",
+                  "locationId": "loc-belen",
+                  "characterIds": [
+                    "char-santos",
+                    "char-bubba"
+                  ],
+                  "actionDescription": "Cuadros 17-18: La sangre se vuelve negra sobre las piedras del suelo formando la cabeza de un cordero negro de ojos rojos que luego se disipa en humo. Soldados y capitanes huyen despavoridos en la noche jurando jamás volver a Belén.",
+                  "lightingMood": "Sangre negra brillante dibujando la silueta de un cordero oscuro entre humo sulfuroso",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-duendes-belen",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-due-10",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "LA SANGRE NEGRA FORMÓ LA CABEZA DE UN CORDERO SOBRE LAS PIEDRAS... HUYERON EN LA NOCHE JURANDO JAMÁS VOLVER A BELÉN.",
+                      "x": 6,
+                      "y": 62,
+                      "width": 88
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ep-tormenta",
+          "number": 3,
+          "title": "Capítulo III: Tormenta de Sangre y Arena (El Escape)",
+          "type": "comic",
+          "status": "Guion Completo • 15 Cuadros Listos",
+          "synopsis": "Santos aprovecha una brutal tormenta de arena para desertar del regimiento e ir en busca de su familia. En medio de las balas del capitán Ugarte, su amigo Domingo cae herido. Tras luchar contra su propio miedo y oler en la sangre el vino compartido la noche anterior, Santos regresa en el caballo Tormenta y sale convertido en hombre.",
+          "historicalContext": "Enfoque y estética: Capítulo cargado de sangre, terror, violencia y la fuerza desatada de la Naturaleza en el desierto, con conversaciones cortas pero profundas. Conecta directamente con la apertura in media res de la historia global de Santos.",
+          "proseContent": "PERSONAJES: Santos, Domingo, un Caballo (Tormenta), el capitán al mando (Ugarte).\nRESUMEN Y NARRATIVA: Santos se enfrenta a un dilema que le hace cuestionarse sus creencias y convicciones en la vida. El tener la posibilidad de escapar del regimiento y la vida en peligro de un amigo y la suya propia le hace replantearse si está dispuesto realmente a sacrificar todo por lo que busca: el bienestar de su familia. Santos sufre su indecisión y, en la tormenta, sale convertido en hombre.\nEnfoque y estética: Capítulo cargado de sangre, terror, violento, con bastante fuerza de la Naturaleza y conversaciones cortas pero profundas.\n\n[[ILUSTRACION:asset-tormenta-escape|Santos rescata a Domingo a lomos de Tormenta bajo el ojo de la tempestad de arena]]\n\nCuadro 1. La arena se desenvolvía y rasgaba la ropa arrastrando cactus, granos de arena y roca contra los cielos. Los caballos habían intentado huir, pero perdiendo la esperanza azotaban el suelo y gemían con sonidos que parecían venir del infierno. En la tormenta, Santos ve un ojo gigantesco que parece ser el diablo.\nCuadro 2. Santos decidió que era su momento: escapar de su lugar en el centro de la caravana y lanzarse contra el desierto esperando encontrar la paz tras la cortina de arena.\nCuadro 3. El capitán Ugarte gritaba que se detuvieran, pero le era imposible distinguir quién se iba ni detenerlo. Su rostro es de ira pura y refleja la máscara de la muerte, como si la tormenta lo hubiese envuelto y poseído.\nCuadro 4. Tras Santos otros soldados lo siguieron. Él confiaba en su sentido de la orientación y estaba decidido a marchar hacia el sur; otros se dispersaron perdidos hacia el norte.\nCuadro 5. La arena seguía incólume agrietando la piel y sacando sangre al golpear los labios. Santos cubría sus ojos con las manos y caminaba mirando el suelo, deseando que la tormenta durara para alejarse antes de ser perseguido.\nCuadro 6. Sonaron disparos. Santos siente el silbido de las balas y ya no distingue qué es arena y qué es plomo. Un disparo pasa rozándolo, luego otro, y escucha a un hombre gritar de dolor. Por primera vez en tierra firme sopesa realmente la posibilidad de morir.\nCuadro 7. Viene a su memoria lo que Domingo le había contado durante la campaña del desierto: cómo una vez recibió un disparo y no lo supo hasta que bajó la adrenalina al llegar a su hogar y vio la herida en su brazo, pasando un mes entero de fiebre en que pensó por primera vez en la muerte.\nCuadro 8. Santos recuerda esa historia mientras intenta ver al frente, cuando siente un peso desplomarse a su lado: es Domingo, quien cae de boca al suelo gritando de dolor con una bala incrustada en la pierna.\nCuadro 9. Por instinto, Santos intenta cargarlo por los brazos, pero otro soldado cae abatido a su lado; asustado por la ráfaga, Santos suelta a Domingo y huye.\nCuadro 10. Mientras corre, Santos choca contra su propia consciencia y se detiene en seco. En una milésima de segundo piensa en devolverse, pero sus piernas no responden, paralizado entre el terror a ser fusilado por desertor, morir en la balacera o seguir huyendo.\nCuadro 11. Niebla mental, mareo y confusión: \"Si me devuelvo me atrapan, y si lo cargo no tengo vendajes ni medicina... probablemente morirá igual. Mejor seguir adelante, mi familia me necesita. No importa seguir siendo un cobarde\".\nCuadro 12. Santos sigue caminando, pero nota sangre sobre sus zapatos. Se revisa el cuerpo creyendo estar herido y no encuentra nada. Se agacha contra el suelo azotado por el viento, toma con su dedo índice la sangre de su bota y la acerca a su rostro. Al olerla, siente como si un trueno le golpeara el pecho —como cuando despiertas de golpe creyendo haber oído un portazo en una habitación en silencio—: de aquella sangre emanaba el olor del vino que había compartido con Domingo y sus camaradas la noche anterior.\nCuadro 13. —¡AAAHHH! —gritó de dolor su compañero, unos treinta metros más atrás. Ya no se escuchaba el tropel ni el relinchar de la caravana.\nCuadro 14. Santos había intentado huir, pero no pudo abandonar a su hermano de armas. Se llenó de coraje, se golpeó la cabeza con el puño y corrió de vuelta justo cuando un caballo sin jinete (Tormenta) emergió entre la muralla de arena y Santos lo atrapó del lazo.\nCuadro 15. Santos cabalgó hasta Domingo, levantó a su amigo del suelo subiéndolo sobre el lomo del caballo y escapó a toda velocidad internándose en la tormenta convertido en hombre.",
+          "proseIllustrations": [
+            "asset-tormenta-escape"
+          ],
+          "pages": [
+            {
+              "id": "page-tor-1",
+              "pageNumber": 1,
+              "layoutTemplate": "cinematic-3",
+              "gutterSize": 12,
+              "pageBackground": "#0d0704",
+              "borderColor": "#ea580c",
+              "panels": [
+                {
+                  "id": "pan-tor-1",
+                  "panelNumber": 1,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Contrapicado apocalíptico",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadros 1-2: Una colosal tormenta de arena arranca cactus y rocas contra el cielo mientras los caballos gimen en el suelo. En las nubes de polvo se dibuja el ojo gigantesco del diablo, y Santos decide escapar del centro de la caravana.",
+                  "lightingMood": "Torbellino ocre y rojo sangre, silueta de ojo demoníaco en la tormenta",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-tormenta-escape",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-1",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "LA ARENA RASGABA LA ROPA Y LOS CABALLOS GEMÍAN COMO EN EL INFIERNO. EN LA TORMENTA, SANTOS VIO UN OJO QUE PARECÍA SER EL DIABLO... Y DECIDIÓ ESCAPAR.",
+                      "x": 6,
+                      "y": 8,
+                      "width": 88
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-tor-2",
+                  "panelNumber": 2,
+                  "shotType": "Primerísimo Primer Plano (Extreme Close-Up)",
+                  "cameraAngle": "Frontal feroz",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-ugarte"
+                  ],
+                  "actionDescription": "Cuadro 3: El capitán Ugarte grita órdenes furiosas tratando de frenar la huida sin poder ver quién deserta; su rostro envuelto por la arena refleja la máscara misma de la muerte.",
+                  "lightingMood": "Arena cortante golpeando el rostro iracundo en sombras duras",
+                  "aspectRatio": "--ar 1:1",
+                  "assetId": "asset-tormenta-escape",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-2",
+                      "type": "speech",
+                      "speaker": "CAPITÁN UGARTE",
+                      "text": "—¡DETÉNGANSE, DESERTORES! ¡FUEGO A DISCRECIÓN!",
+                      "x": 8,
+                      "y": 66,
+                      "width": 84
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-tor-3",
+                  "panelNumber": 3,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Picado en diagonal",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadros 4-6: Santos avanza hacia el sur cubriéndose los ojos con las manos con los labios partidos en sangre, mientras otros desertores corren al norte y las balas de fusil empiezan a silbar confundidas con la arena.",
+                  "lightingMood": "Trazos de balas atravesando la neblina naranja de polvo",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-tormenta-escape",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-3a",
+                      "type": "sfx",
+                      "speaker": "SFX",
+                      "text": "¡ZIIIING! ¡BANG!",
+                      "x": 12,
+                      "y": 10,
+                      "width": 52
+                    },
+                    {
+                      "id": "b-tor-3b",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "SANTOS YA NO SABÍA QUÉ ERA ARENA Y QUÉ ERA BALA.",
+                      "x": 8,
+                      "y": 70,
+                      "width": 82
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "page-tor-2",
+              "pageNumber": 2,
+              "layoutTemplate": "grid-4",
+              "gutterSize": 12,
+              "pageBackground": "#0d0704",
+              "borderColor": "#ea580c",
+              "panels": [
+                {
+                  "id": "pan-tor-4",
+                  "panelNumber": 4,
+                  "shotType": "Plano Americano (Cowboy Shot)",
+                  "cameraAngle": "Nivel del suelo",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-santos",
+                    "char-domingo"
+                  ],
+                  "actionDescription": "Cuadros 7-8: Mientras Santos recuerda la historia de la fiebre de Domingo, un peso se desploma de boca a su lado: es Domingo, retorciéndose con la pierna destrozada por un disparo.",
+                  "lightingMood": "Polvo denso a ras de tierra y mancha carmesí expandiéndose en el pantalón de Domingo",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-tormenta-escape",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-4",
+                      "type": "speech",
+                      "speaker": "DOMINGO",
+                      "text": "—¡AAAHH! ¡Santos, ayúdame, me dieron en la pierna!",
+                      "x": 8,
+                      "y": 64,
+                      "width": 84
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-tor-5",
+                  "panelNumber": 5,
+                  "shotType": "Plano Holandés / Inclinado (Dutch Angle)",
+                  "cameraAngle": "Lateral de pánico",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-santos",
+                    "char-domingo"
+                  ],
+                  "actionDescription": "Cuadro 9: Santos intenta levantar a Domingo por los brazos, pero otro soldado cae abatido por una bala justo a su lado; presa del pánico, Santos suelta a Domingo y corre.",
+                  "lightingMood": "Impacto de bala levantando arena y sangre a centímetros de Santos",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-tormenta-escape",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-5",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "CAYÓ OTRO SOLDADO A SU LADO. ASUSTADO, SANTOS SOLTÓ A DOMINGO Y HUYÓ.",
+                      "x": 8,
+                      "y": 66,
+                      "width": 84
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-tor-6",
+                  "panelNumber": 6,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Frontal aislado en la niebla",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadros 10-11: Santos se detiene paralizado en medio de la niebla mental y el viento. Sus piernas tiemblan debatiéndose entre volver a una muerte segura o seguir huyendo como un cobarde por su familia.",
+                  "lightingMood": "Silueta solitaria rodeada de vacío ocre",
+                  "aspectRatio": "--ar 1:1",
+                  "assetId": "asset-santos-concept",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-6",
+                      "type": "thought",
+                      "speaker": "SANTOS",
+                      "text": "Si vuelvo me fusilan por desertor... y sin vendajes morirá igual. Mi familia me necesita vivo... aunque siga siendo un cobarde.",
+                      "x": 6,
+                      "y": 58,
+                      "width": 88
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-tor-7",
+                  "panelNumber": 7,
+                  "shotType": "Primerísimo Primer Plano (Extreme Close-Up)",
+                  "cameraAngle": "Detalle de mano y rostro",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadro 12: Agachado contra el viento, Santos toca con su índice la sangre sobre su zapato y la huele: como un trueno en medio del silencio, reconoce el aroma del vino que compartió con Domingo y sus camaradas la noche anterior.",
+                  "lightingMood": "Contraste intenso entre la gota roja en el dedo índice y los ojos abiertos como un relámpago",
+                  "aspectRatio": "--ar 4:3",
+                  "assetId": "asset-santos-concept",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-7",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "AL OLER LA SANGRE EN SU ZAPATO SINTIÓ UN TRUENO EN EL PECHO: EMANABA EL OLOR DEL VINO COMPARTIDO CON SUS CAMARADAS LA NOCHE ANTERIOR.",
+                      "x": 6,
+                      "y": 58,
+                      "width": 88
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "page-tor-3",
+              "pageNumber": 3,
+              "layoutTemplate": "hero-2",
+              "gutterSize": 12,
+              "pageBackground": "#0d0704",
+              "borderColor": "#ea580c",
+              "panels": [
+                {
+                  "id": "pan-tor-8",
+                  "panelNumber": 8,
+                  "shotType": "Plano Medio (Medium Shot)",
+                  "cameraAngle": "Contrapicado heroico",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-santos"
+                  ],
+                  "actionDescription": "Cuadros 13-14: Un grito desgarrador de Domingo resuena treinta metros atrás. Santos se golpea la cabeza llenándose de coraje para regresar, justo cuando el caballo Tormenta emerge entre la arena y lo atrapa del lazo.",
+                  "lightingMood": "Caballo negro encabritado emergiendo de la cortina de arena dorada",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-tormenta-escape",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-8a",
+                      "type": "speech",
+                      "speaker": "DOMINGO (A LO LEJOS)",
+                      "text": "—¡AAAHHH!",
+                      "x": 10,
+                      "y": 10,
+                      "width": 35
+                    },
+                    {
+                      "id": "b-tor-8b",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "SE LLENÓ DE CORAJE, SE GOLPEÓ LA CABEZA Y VOLVIÓ MIENTRAS UN CABALLO APARECÍA ENTRE LA TORMENTA Y LO COGIÓ DEL LAZO.",
+                      "x": 8,
+                      "y": 68,
+                      "width": 84
+                    }
+                  ]
+                },
+                {
+                  "id": "pan-tor-9",
+                  "panelNumber": 9,
+                  "shotType": "Plano General Panorámico (Extreme Wide Shot)",
+                  "cameraAngle": "Lateral épico en galope",
+                  "locationId": "loc-desierto-tormenta",
+                  "characterIds": [
+                    "char-santos",
+                    "char-domingo"
+                  ],
+                  "actionDescription": "Cuadro 15: Santos cabalga a toda velocidad sobre el caballo Tormenta tras haber subido a su amigo Domingo del suelo, atravesando la muralla de arena y saliendo convertido en hombre.",
+                  "lightingMood": "Luz dorada rompiendo el polvo oscuro del desierto",
+                  "aspectRatio": "--ar 16:9",
+                  "assetId": "asset-tormenta-escape",
+                  "imageZoom": 100,
+                  "imageOffsetX": 50,
+                  "imageOffsetY": 50,
+                  "bubbles": [
+                    {
+                      "id": "b-tor-9",
+                      "type": "caption",
+                      "speaker": "NARRADOR",
+                      "text": "SANTOS SUBIÓ A SU AMIGO SOBRE EL CABALLO Y ESCAPÓ A TODA VELOCIDAD... EN LA TORMENTA, SALIÓ CONVERTIDO EN HOMBRE.",
+                      "x": 6,
+                      "y": 64,
+                      "width": 88
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proy-poemario",
+      "name": "Poemario",
+      "format": "poem",
+      "genre": "Poesía",
+      "accentColor": "#a3a3a3",
+      "synopsis": "",
+      "poems": [],
+      "characters": [],
+      "locations": [],
+      "timeline": [],
+      "assets": [],
+      "episodes": []
+    }
+  ]
+}
