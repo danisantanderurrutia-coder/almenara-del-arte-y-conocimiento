@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="beam" cx="50%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0b0d12"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#f5b95b" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect width="64" height="64" rx="14" fill="url(#beam)"/>
+  <g transform="translate(8,8)" fill="none" stroke="#f5b95b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 43l2.5-20h7L30 43M13 43h22M16.5 23h15M18 19h12"/>
+    <path d="M19.5 19l1.5-5.5h6l1.5 5.5"/>
+  </g>
+  <g transform="translate(8,8)">
+    <path d="M24 4.5l1.7 5.3 5.3 1.7-5.3 1.7L24 18.5l-1.7-5.3-5.3-1.7 5.3-1.7z" fill="#fde68a"/>
+    <g fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" opacity="0.85">
+      <path d="M7 11.5h5.5M35.5 11.5H41M10.5 5.5l4 3M37.5 5.5l-4 3"/>
+    </g>
+    <circle cx="40.5" cy="19.5" r="1.6" fill="#2dd4bf" opacity="0.9"/>
+    <circle cx="8.5" cy="21" r="1.4" fill="#38bdf8" opacity="0.85"/>
+  </g>
+</svg>
