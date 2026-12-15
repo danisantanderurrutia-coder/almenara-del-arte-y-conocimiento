@@ -1228,3 +1228,271 @@
   color: var(--text-dim);
   font: 12px var(--font-mono);
 }
+
+/* ============================================================================
+   PORTALES DEL CONOCIMIENTO (SCIENCE LAB & VENTANA CÓSMICA)
+   ============================================================================ */
+.almenara-portals {
+  position: relative;
+  z-index: 3;
+  margin-bottom: 26px;
+}
+
+.almenara-portals-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.almenara-portals-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 10.5px var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.portals-kicker-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.75);
+}
+
+.portals-config-btn {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-muted);
+  font: 500 11px var(--font-mono);
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.portals-config-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #fafafa;
+}
+
+.almenara-portals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.almenara-portal-card {
+  --portal-accent: #2dd4bf;
+  --portal-glow: rgba(45, 212, 191, 0.18);
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 20px 22px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: inherit;
+  background: linear-gradient(145deg, rgba(16, 18, 24, 0.92), rgba(9, 10, 14, 0.96));
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.almenara-portal-card.portal-theme-science {
+  --portal-accent: #2dd4bf;
+  --portal-glow: rgba(45, 212, 191, 0.16);
+}
+
+.almenara-portal-card.portal-theme-cosmic {
+  --portal-accent: #38bdf8;
+  --portal-glow: rgba(56, 189, 248, 0.18);
+}
+
+.almenara-portal-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 12% 18%, var(--portal-glow), transparent 58%);
+  opacity: 0.75;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+
+.almenara-portal-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--portal-accent), transparent 75%);
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.almenara-portal-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--portal-accent) 45%, rgba(255, 255, 255, 0.14));
+  box-shadow: 0 14px 32px -12px rgba(0, 0, 0, 0.75), 0 0 24px -8px var(--portal-glow);
+}
+
+.almenara-portal-card:hover::before {
+  opacity: 1;
+}
+
+.portal-card-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(circle at 85% 20%, rgba(0, 0, 0, 0.8), transparent 70%);
+  pointer-events: none;
+}
+
+.portal-card-icon {
+  position: relative;
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  border-radius: 12px;
+  color: var(--portal-accent);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid color-mix(in srgb, var(--portal-accent) 32%, rgba(255, 255, 255, 0.08));
+  box-shadow: inset 0 0 18px var(--portal-glow);
+}
+
+.portal-card-body {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.portal-card-tag {
+  font: 600 10px var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--portal-accent);
+}
+
+.portal-card-title {
+  margin: 0;
+  font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #fafafa;
+}
+
+.portal-card-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.portal-card-footer {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.portal-card-url {
+  font: 400 11px var(--font-mono);
+  color: var(--text-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.portal-card-cta {
+  font: 600 11.5px var(--font-mono);
+  color: var(--portal-accent);
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.portal-card-cta .arrow {
+  transition: transform 0.18s ease;
+}
+
+.almenara-portal-card:hover .portal-card-cta .arrow {
+  transform: translate(2px, -2px);
+}
+
+/* Modal de configuración de portales */
+.portals-modal-hint {
+  margin: 0 0 14px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.portals-config-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.portal-config-block {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.portal-config-head {
+  font: 600 11px var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.portal-config-block .form-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.portal-config-block .form-input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(8, 9, 13, 0.9);
+  color: #fafafa;
+  font-size: 12.5px;
+}
+
+@media (max-width: 780px) {
+  .almenara-portals-grid {
+    grid-template-columns: 1fr;
+  }
+}

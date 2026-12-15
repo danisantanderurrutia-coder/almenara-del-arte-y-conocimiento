@@ -16,7 +16,8 @@
     { id: 10, name: 'Monograma', svg: wrap(`<g ${S}><path d="M10 40V8h18a9 9 0 010 18H10"/><path d="M28 26l12 14"/></g>`) }
   ];
   const NAMES = [
-    ['Almenara de los Sueños', 'Nombre elegido'],
+    ['Almenara del Arte y el Conocimiento', 'Nombre elegido'],
+    ['Almenara de los Sueños', 'Nombre anterior'],
     ['Archivo', 'Repositorio de obras y materiales'],
     ['Scriptorium', 'Sala histórica de copia y escritura'],
     ['Bitácora', 'Registro continuo de trabajo'],
@@ -30,8 +31,8 @@
     ['Escritorio', 'Mesa de trabajo cotidiana'],
     ['Gestor de Proyectos', 'Neutro y funcional']
   ];
-  const KEY = 'brand-choice-v3';
-  const DEFAULT = { logo: 11, name: 'Almenara de los Sueños' };
+  const KEY = 'brand-choice-v4';
+  const DEFAULT = { logo: 11, name: 'Almenara del Arte y el Conocimiento' };
   const get = () => {
     let c = DEFAULT;
     try { c = Object.assign({}, DEFAULT, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}

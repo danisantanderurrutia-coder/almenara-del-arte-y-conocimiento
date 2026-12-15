@@ -304,17 +304,138 @@ function renderProjectMenu(activeU, isHome) {
 function closeProjectMenu() { document.getElementById('projectMenu').classList.add('hidden'); }
 
 // ============================================================================
-// LANDING (ALMENARA DE LOS SUEÑOS — FARO GIRATORIO, TOMOS & ÍNDICE EDITORIAL)
+// LANDING (ALMENARA DEL ARTE Y EL CONOCIMIENTO — FARO, PORTALES & TOMOS)
 // ============================================================================
 let homeFormatFilter = 'all';
 let homeSearchQuery = '';
 let homeViewMode = localStorage.getItem('almenara_view_mode') || 'gallery'; // 'gallery' | 'index'
 let homeBeaconActive = localStorage.getItem('almenara_beacon_active') !== 'false';
 let homeEpigraph =
-  localStorage.getItem('almenara_epigraph') ||
-  '«Toda historia es una torre encendida en mitad de la noche para que otros navegantes encuentren la costa.»';
+  localStorage.getItem('almenara_epigraph_v2') ||
+  '«Iluminando la oscuridad del universo a través del pensamiento libre.»';
 let beaconRafId = null;
 let beaconAngleDeg = 25;
+
+const PORTALS_STORAGE_KEY = 'almenara_knowledge_portals_v1';
+const DEFAULT_KNOWLEDGE_PORTALS = [
+  {
+    id: 'science-lab',
+    tag: 'LABORATORIO DE CIENCIA',
+    name: 'Science Lab',
+    description: 'Investigación científica, experimentos, notas técnicas y modelos de conocimiento.',
+    url: 'https://danisantanderurrutia-coder.github.io/knowledge-lab/',
+    theme: 'science'
+  },
+  {
+    id: 'ventana-cosmica',
+    tag: 'OBSERVATORIO & EXOBIOLOGÍA',
+    name: 'Ventana Cósmica',
+    description: 'Exploración del universo, fenómenos anómalos, astrobiología y vida extraterrestre.',
+    url: 'https://danisantanderurrutia-coder.github.io/ventana-cosmica/',
+    theme: 'cosmic'
+  }
+];
+
+function getKnowledgePortals() {
+  try {
+    const raw = localStorage.getItem(PORTALS_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed) && parsed.length) return parsed;
+    }
+  } catch (e) {}
+  return DEFAULT_KNOWLEDGE_PORTALS.map((p) => Object.assign({}, p));
+}
+
+function saveKnowledgePortals(portals) {
+  localStorage.setItem(PORTALS_STORAGE_KEY, JSON.stringify(portals));
+}
+
+function renderPortalIcon(theme) {
+  if (theme === 'science') {
+    return `<svg viewBox="0 0 48 48" width="100%" height="100%" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="24" rx="18" ry="7.5" transform="rotate(30 24 24)"/><ellipse cx="24" cy="24" rx="18" ry="7.5" transform="rotate(-30 24 24)"/><ellipse cx="24" cy="24" rx="18" ry="7.5" transform="rotate(90 24 24)"/><circle cx="24" cy="24" r="3.2" fill="currentColor" stroke="none"/></svg>`;
+  }
+  return `<svg viewBox="0 0 48 48" width="100%" height="100%" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="10"/><path d="M6 29c5 4.2 14.2 4.4 23.6.5 9.4-3.9 15-10.2 12.4-14.5-1.5-2.5-5.6-3.5-11-2.8"/><circle cx="37" cy="11" r="1.8" fill="currentColor" stroke="none"/><circle cx="11" cy="13" r="1.4" fill="currentColor" stroke="none"/><circle cx="36" cy="37" r="1.3" fill="currentColor" stroke="none"/></svg>`;
+}
+
+function formatPortalHost(url) {
+  try {
+    const u = new URL(url);
+    return (u.host + u.pathname).replace(/\/$/, '');
+  } catch (e) {
+    return url;
+  }
+}
+
+function openPortalsConfigModal() {
+  const portals = getKnowledgePortals();
+  const body = `
+    <p class="portals-modal-hint">Edita el nombre, la descripción o la URL de GitHub Pages de cada acceso directo cuando renombres o muevas tus repositorios.</p>
+    <form id="portalsConfigForm" class="portals-config-form">
+      ${portals
+        .map(
+          (p, i) => `
+        <div class="portal-config-block">
+          <div class="portal-config-head">Portal ${i + 1} · ${esc(p.theme === 'science' ? 'Ciencia' : 'Cosmos')}</div>
+          <label class="form-label">Nombre
+            <input type="text" class="form-input" name="name_${i}" value="${esc(p.name)}" required />
+          </label>
+          <label class="form-label">Etiqueta superior
+            <input type="text" class="form-input" name="tag_${i}" value="${esc(p.tag)}" />
+          </label>
+          <label class="form-label">Descripción
+            <input type="text" class="form-input" name="desc_${i}" value="${esc(p.description)}" />
+          </label>
+          <label class="form-label">URL (GitHub Pages o local)
+            <input type="url" class="form-input" name="url_${i}" value="${esc(p.url)}" required />
+          </label>
+        </div>
+      `
+        )
+        .join('')}
+      <div class="modal-actions" style="display:flex;justify-content:space-between;gap:10px;margin-top:16px;">
+        <button type="button" id="btnResetPortals" class="btn-secondary btn-sm">Restaurar por defecto</button>
+        <div style="display:flex;gap:8px;">
+          <button type="button" id="btnCancelPortals" class="btn-secondary btn-sm">Cancelar</button>
+          <button type="submit" class="btn-accent btn-sm">Guardar portales</button>
+        </div>
+      </div>
+    </form>
+  `;
+  openModal('Configurar Portales del Conocimiento', body);
+
+  const form = document.getElementById('portalsConfigForm');
+  const btnCancel = document.getElementById('btnCancelPortals');
+  const btnReset = document.getElementById('btnResetPortals');
+
+  if (btnCancel) btnCancel.addEventListener('click', closeModal);
+  if (btnReset) {
+    btnReset.addEventListener('click', () => {
+      localStorage.removeItem(PORTALS_STORAGE_KEY);
+      closeModal();
+      renderHome();
+      if (typeof showToast === 'function') showToast('Portales restaurados por defecto');
+    });
+  }
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      const updated = portals.map((p, i) => ({
+        id: p.id,
+        theme: p.theme,
+        name: String(fd.get(`name_${i}`) || p.name).trim(),
+        tag: String(fd.get(`tag_${i}`) || p.tag).trim(),
+        description: String(fd.get(`desc_${i}`) || p.description).trim(),
+        url: String(fd.get(`url_${i}`) || p.url).trim()
+      }));
+      saveKnowledgePortals(updated);
+      closeModal();
+      renderHome();
+      if (typeof showToast === 'function') showToast('Portales actualizados');
+    });
+  }
+}
 
 // Extrae una vista previa viva según el formato (tríptico de viñetas, versos o capitular de novela)
 function renderLiveFormatPreview(u) {
@@ -525,7 +646,8 @@ function startAlmenaraBeaconEngine() {
 function renderHome() {
   const c = document.getElementById('tab-home');
   const ps = state.db.universes || [];
-  const brand = window.BRAND ? window.BRAND.get() : { name: 'Almenara de los Sueños', svg: '' };
+  const brand = window.BRAND ? window.BRAND.get() : { name: 'Almenara del Arte y el Conocimiento', svg: '' };
+  const portals = getKnowledgePortals();
 
   const totalChapters = ps.reduce((acc, u) => acc + ((u.episodes || []).length), 0);
   const totalPoems = ps.reduce((acc, u) => acc + ((u.poems || []).length), 0);
@@ -568,7 +690,7 @@ function renderHome() {
             <div>
               <div class="almenara-eyebrow">
                 <span class="almenara-eyebrow-dot"></span>
-                <span>ARCHIVO PERSONAL &amp; ESTUDIO DE OBRAS</span>
+                <span>OBSERVATORIO DE ARTE, ESCRITURA &amp; CIENCIA</span>
                 <button id="btnToggleBeacon" class="beacon-toggle-pill" title="Pausar o activar el giro del haz de luz del faro">
                   ${homeBeaconActive ? '✦ Faro: Girando' : '◦ Faro: Fijo'}
                 </button>
@@ -609,6 +731,45 @@ function renderHome() {
             <strong>${String(totalAssets).padStart(2, '0')}</strong>
             <span>Grabados</span>
           </div>
+        </div>
+      </section>
+
+      <!-- 1.5 PORTALES DEL CONOCIMIENTO (SCIENCE LAB & VENTANA CÓSMICA) -->
+      <section class="almenara-portals" aria-label="Portales del Conocimiento">
+        <div class="almenara-portals-head">
+          <div class="almenara-portals-kicker">
+            <span class="portals-kicker-dot"></span>
+            <span>PORTALES DE CIENCIA &amp; EXPLORACIÓN</span>
+          </div>
+          <button id="btnConfigPortals" class="portals-config-btn" title="Editar nombres y URLs de los portales">
+            ✎ Configurar enlaces
+          </button>
+        </div>
+        <div class="almenara-portals-grid">
+          ${portals
+            .map(
+              (p) => `
+            <a
+              class="almenara-portal-card beacon-surface portal-theme-${esc(p.theme || 'science')}"
+              href="${esc(p.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="portal-card-grid-bg" aria-hidden="true"></div>
+              <div class="portal-card-icon">${renderPortalIcon(p.theme)}</div>
+              <div class="portal-card-body">
+                <span class="portal-card-tag">${esc(p.tag)}</span>
+                <h2 class="portal-card-title">${esc(p.name)}</h2>
+                <p class="portal-card-desc">${esc(p.description)}</p>
+                <div class="portal-card-footer">
+                  <span class="portal-card-url">${esc(formatPortalHost(p.url))}</span>
+                  <span class="portal-card-cta">Abrir portal <span class="arrow">↗</span></span>
+                </div>
+              </div>
+            </a>
+          `
+            )
+            .join('')}
         </div>
       </section>
 
@@ -836,10 +997,16 @@ function renderHome() {
       const next = prompt('Edita el epígrafe o lema de tu estudio:', homeEpigraph);
       if (next !== null && next.trim()) {
         homeEpigraph = next.trim();
-        localStorage.setItem('almenara_epigraph', homeEpigraph);
+        localStorage.setItem('almenara_epigraph_v2', homeEpigraph);
         renderHome();
       }
     });
+  }
+
+  // Configurar portales de conocimiento (Science Lab / Ventana Cósmica)
+  const btnConfigPortals = document.getElementById('btnConfigPortals');
+  if (btnConfigPortals) {
+    btnConfigPortals.addEventListener('click', openPortalsConfigModal);
   }
 
   // Buscador instantáneo
