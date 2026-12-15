@@ -323,7 +323,7 @@ const DEFAULT_KNOWLEDGE_PORTALS = [
     tag: 'LABORATORIO DE CIENCIA',
     name: 'Science Lab',
     description: 'Investigación científica, experimentos, notas técnicas y modelos de conocimiento.',
-    url: 'https://danisantanderurrutia-coder.github.io/knowledge-lab/',
+    url: 'https://danisantanderurrutia-coder.github.io/science-lab/',
     theme: 'science'
   },
   {
